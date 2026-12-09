@@ -34,7 +34,7 @@
     text-decoration:none;font-weight:700;}
 
   /* ================= MASTHEAD ================= */
-  .masthead{background:var(--navy-deep);padding:.3in .5in .24in .5in;
+  .masthead{background:var(--navy-deep);padding:.25in .5in .2in .5in;
     display:flex;align-items:center;gap:.26in;}
   .logo{flex:0 0 auto;display:flex;align-items:center;gap:11px;}
   .logo svg{display:block;}
@@ -69,27 +69,27 @@
   .goldrule{height:2.5px;background:linear-gradient(90deg,var(--gold) 0%,var(--gold) 62%,var(--navy) 62%,var(--navy) 100%);}
 
   /* ================= GRID ================= */
-  .grid{display:grid;grid-template-columns:1fr 2.48in;padding:.22in .5in .16in .5in;flex:1;}
+  .grid{display:grid;grid-template-columns:1fr 2.48in;padding:.16in .5in .11in .5in;flex:1;}
   .main{padding-right:.34in;border-right:1px solid var(--line);}
-  .side{padding-left:.34in;display:flex;flex-direction:column;gap:.16in;}
+  .side{padding-left:.34in;display:flex;flex-direction:column;gap:.1in;}
 
   h2{font-family:"Cambria",Georgia,serif;font-size:11.6pt;font-weight:700;color:var(--navy);
     margin:0 0 7px 0;display:flex;align-items:center;gap:8px;}
   h2::after{content:"";flex:1;height:1px;background:var(--rule);}
-  .block + .block{margin-top:.11in;}
+  .block + .block{margin-top:.09in;}
   p{font-size:9.4pt;line-height:1.48;margin:0 0 7px 0;}
   p:last-child{margin-bottom:0;}
   .need{color:#A8801A;font-style:italic;}
   :root[data-theme="dark"] .need{color:var(--gold-lt);}
 
   .comp{margin:0;padding:0;list-style:none;}
-  .comp li{font-size:9.2pt;line-height:1.4;padding:4.5px 0 4.5px 13px;position:relative;
+  .comp li{font-size:9.2pt;line-height:1.4;padding:3.5px 0 3.5px 13px;position:relative;
     border-top:1px solid var(--line);}
   .comp li:first-child{border-top:none;}
-  .comp li::before{content:"";position:absolute;left:0;top:10px;width:4px;height:4px;background:var(--gold);}
+  .comp li::before{content:"";position:absolute;left:0;top:9px;width:4px;height:4px;background:var(--gold);}
   .comp b{color:var(--navy);}
 
-  .pp{background:var(--panel);border-left:3px solid var(--gold);padding:.13in .16in;}
+  .pp{background:var(--panel);border-left:3px solid var(--gold);padding:.1in .16in;}
   .pp-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px;}
   .pp-client{font-size:9.6pt;font-weight:700;color:var(--navy);}
   .pp-meta{font-size:8pt;color:var(--slate);white-space:nowrap;}
@@ -103,7 +103,7 @@
     letter-spacing:.04em;display:block;margin-top:3px;}
 
   .diff{margin:0;padding:0;list-style:none;}
-  .diff li{font-size:9.2pt;line-height:1.42;padding:2px 0 2px 15px;position:relative;}
+  .diff li{font-size:9.2pt;line-height:1.42;padding:1.5px 0 1.5px 15px;position:relative;}
   .diff li::before{content:"\25B8";position:absolute;left:0;color:var(--gold);font-size:8pt;top:3px;}
   .diff b{color:var(--navy);}
 
@@ -143,8 +143,22 @@
   .cred .sub{color:var(--slate);}
 
   /* ================= FOOTER ================= */
-  .foot{background:var(--navy-deep);padding:.14in .5in;display:flex;
-    justify-content:space-between;align-items:center;gap:9px;flex-wrap:nowrap;}
+  /* SCRIPTURE: Psalm 16:5-6, the verse Lot 9 is built on (same as the site footer, site.css
+     section 15). KING JAMES VERSION, word for word: do NOT reword, re-punctuate or lowercase
+     LORD; the <i> on "is" and "places" marks translator-supplied words, so the verse is set
+     roman, never italic. Added 2026-12-09 (Will: the statement must carry it like the site). */
+  .foot{background:var(--navy-deep);padding:.1in .5in .11in .5in;}
+  .foot-verse{text-align:center;padding-bottom:6px;margin-bottom:7px;
+    border-bottom:1px solid rgba(201,162,39,.34);font-family:"Cambria",Georgia,serif;
+    font-size:7.8pt;line-height:1.42;color:#E9EEF8;font-style:normal;text-wrap:balance;}
+  .foot-verse i{font-style:italic;}
+  .foot-verse .ref{font-family:"Calibri","Segoe UI",system-ui,sans-serif;font-size:6.3pt;
+    font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);
+    margin-left:7px;white-space:nowrap;font-style:normal;}
+  .foot-row{display:flex;justify-content:space-between;align-items:center;gap:9px;flex-wrap:nowrap;}
+  .card .vals{font-size:8.6pt;font-weight:700;color:var(--navy);margin:0 0 4px 0;letter-spacing:.02em;}
+  .card .vals .sep{color:var(--gold);padding:0 3px;}
+  .card .valnote{font-size:8.2pt;line-height:1.35;margin:0;color:var(--ink);}
   .foot-i{font-size:7.2pt;color:#B9C7E0;white-space:nowrap;}
   .foot-i b{color:var(--gold);font-weight:700;letter-spacing:.03em;text-transform:uppercase;font-size:6.3pt;}
   .foot-mark{display:flex;align-items:center;gap:6px;}
@@ -186,7 +200,7 @@
       <div class="mast-text">
         <p class="legal">Lot 9 LLC</p>
         <p class="tagline">Federal IT, Audiovisual &amp; Safety Products Reseller<br>
-          Colorado Springs, CO &middot; Established October 2022</p>
+          Established with God first since 2022</p>
       </div>
       <div class="chips">
         <span class="chip solid"><span class="dot" style="background:#0B2140;"></span>SDVOSB &middot; VOSB</span>
@@ -211,7 +225,7 @@
             <b>business-to-government technology resale</b>. Lot 9 is <b>primarily engaged in the
             retail and wholesale trade</b> as an established <b>dealer and reseller of IT hardware
             and software, audiovisual and imaging equipment, and safety and facility products</b>, supplied
-            to federal agencies through authorized OEM and national distribution channels.</p>
+            to federal, state and local agencies through authorized OEM and national distribution channels.</p>
           <p>Our value is straightforward: we bring the catalogs of major OEMs and national
             distributors into set-aside channels those large firms cannot bid directly.</p>
         </div>
@@ -301,6 +315,12 @@
         </div>
 
         <div class="card">
+          <h3>Our Foundation</h3>
+          <p class="vals">Integrity<span class="sep">&middot;</span>Stewardship<span class="sep">&middot;</span>Service</p>
+          <p class="valnote">We do what we say we will do and take care of what we are trusted with.</p>
+        </div>
+
+        <div class="card">
           <h3>Credentials</h3>
           <ul class="cred">
             <li><b>B.S. Computer Science</b>, 2025</li>
@@ -314,6 +334,8 @@
 
     <!-- ================= FOOTER ================= -->
     <div class="foot">
+      <div class="foot-verse">The LORD <i>is</i> the portion of mine inheritance and of my cup: thou maintainest my lot. The lines are fallen unto me in pleasant <i>places</i>; yea, I have a goodly heritage.<span class="ref">Psalm 16:5&ndash;6 &middot; KJV</span></div>
+      <div class="foot-row">
       <div class="foot-mark">
         <svg width="16" height="16" viewBox="0 0 46 46" fill="none">
           <rect x="1.5" y="1.5" width="43" height="43" stroke="#C9A227" stroke-width="3"/>
@@ -338,6 +360,7 @@
            Edit here, re-run the generator, re-render both PDFs, confirm 1 page each. -->
       <div class="foot-i"><b>Contact</b>&nbsp; Request our direct capability statement via the Contact Us form at lot9llc.com/contact.html</div>
       <div class="foot-i"><b>Location</b>&nbsp; Colorado Springs, CO</div>
+      </div>
     </div>
 
   </div>
